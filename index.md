@@ -6,12 +6,12 @@ layout: homepage
 
 Hi! My name is Xing Chen (陈醒, [meaning of my first name](https://en.wiktionary.org/wiki/%E9%86%92#Definitions)). I am an associate professor at the School of International Relations and Public Affairs (SIRPA) at Fudan University.  
 
-My research asks how authoritarian regimes endure. I study this question from two sides. Inside the state, I show that local officials facing multiple, high-pressure evaluations comply in distorted ways: they produce propaganda for their superiors rather than the public, and they meet targets by shifting costs elsewhere. In society, I show that citizens adapt to authoritarian rule by identifying with power and internalizing hardship. These habits sustain support until information or crises overwhelm them. I use causal inference with original surveys, experiments, administrative data, and text, mostly from China.
+I study information politics in authoritarian regimes: how the state produces and frames political information, how citizens process it, and when it loses its effect. Within the bureaucracy, I show that local officials often produce propaganda that signals loyalty to superiors rather than persuading the public. Among citizens, I show that citizens adapt to authoritarian rule by identifying with power, internalizing hardship, and relying on official labels. These adaptations sustain regime support and keep discontent latent; my work identifies the scope conditions under which they break down. I use causal inference with original surveys, experiments, administrative data, and text, mostly from China.
 
 My research has appeared or is forthcoming in ***World Development, Research & Politics, Journal of Development Economics, Governance***, and other journals, as well as the ***Oxford Handbook on Authoritarian Politics***.
 
 ## Research Interests
-- Authoritarian Politics, Political Economy, Political Behavior, Public Opinion
+- Authoritarian Politics, Political Economy of Information, Information Politics, Public Opinion
   
 ## Employment
 -  Associate professor, School of International Relations and Public Affairs, Fudan University, 2026-present
